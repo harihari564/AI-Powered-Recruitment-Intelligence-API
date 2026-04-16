@@ -76,7 +76,7 @@ ARGS: {{"arg1": "value1", "arg2": "value2"}}
 
 After seeing the tool result continue reasoning.
 When done respond EXACTLY like this:
-THOUGHT: I have enough information
+THOUGHT: I have enough informations
 FINAL: your complete answer
 
 Rules:
