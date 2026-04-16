@@ -183,7 +183,7 @@ Direct head-to-head comparison ("who is better, A or B?") consistently produced 
 Three tones are defined with concrete descriptions because a single "professional" instruction produced rejection emails indistinguishable from shortlist ones. Banning specific phrases ("unfortunately", "at this time") proved more effective than describing what to avoid — the model had strong prior associations with these phrases in professional email contexts.
 
 **Bias Detection — Adversarial self-audit**
-Framing the model as a D&I auditor reviewing someone else's work produced more critical and specific flags than asking it to review its own output. Five named bias types with exact labels (gender_coded_language, university_prestige_bias, recency_bias, overconfidence_in_score, age_proxying) reduced false positives significantly compared to a general "check for bias" instruction.
+Framing the model as a D&I auditor reviewing someone else's work produced more critical and specific flags than asking it to review its own output. Five named bias types with exact labels (gender_coded_language, university_prestige_bias, recency_bias, overconfidence_in_score, age_proxying) reduced false positives significantly compared to a general "check for bias" instructions.
 
 ---
 
