@@ -180,7 +180,7 @@ A single example caused the model to clone its structure across all 8 questions.
 Direct head-to-head comparison ("who is better, A or B?") consistently produced anchoring bias — whoever appeared first in the prompt tended to win. Forcing each candidate to be assessed against the rubric independently before synthesis removes this. The tie-break logic gives recruiters a principled escalation path rather than a forced pick.
 
 **Communications — Tone-aware with banned phrase list**
-Three tones are defined with concrete descriptions because a single "professional" instruction produced rejection emails indistinguishable from shortlist ones. Banning specific phrases ("unfortunately", "at this time") proved more effective than describing what to avoid — the model had strong prior associations with these phrases in professional email contexts.
+Three tones are defined with concrete descriptions because a single "professional" instruction produced rejection emails indistinguishable from shortlist ones. Banning specific phrases ("unfortunately", "at this time") proved more effective than describing what to avoid — the model had strong prior associations with these phrases in professional email contextc.
 
 **Bias Detection — Adversarial self-audit**
 Framing the model as a D&I auditor reviewing someone else's work produced more critical and specific flags than asking it to review its own output. Five named bias types with exact labels (gender_coded_language, university_prestige_bias, recency_bias, overconfidence_in_score, age_proxying) reduced false positives significantly compared to a general "check for bias" instructions.
