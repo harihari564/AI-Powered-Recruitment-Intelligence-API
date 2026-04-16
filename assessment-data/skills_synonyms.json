@@ -1,0 +1,164 @@
+{
+  "JavaScript": [
+    "JS",
+    "javascript",
+    "ECMAScript",
+    "ES6",
+    "ES2015+"
+  ],
+  "TypeScript": [
+    "TS",
+    "typescript"
+  ],
+  "Python": [
+    "python",
+    "py",
+    "Python3",
+    "python3"
+  ],
+  "Kubernetes": [
+    "k8s",
+    "K8s",
+    "kubernetes",
+    "kube"
+  ],
+  "Docker": [
+    "docker",
+    "containerisation",
+    "containers"
+  ],
+  "PostgreSQL": [
+    "Postgres",
+    "postgres",
+    "psql",
+    "PgSQL"
+  ],
+  "MySQL": [
+    "mysql",
+    "My SQL"
+  ],
+  "MongoDB": [
+    "mongo",
+    "Mongo",
+    "mongodb"
+  ],
+  "GitHub Actions": [
+    "GH Actions",
+    "github-actions",
+    "Github Actions"
+  ],
+  "Machine Learning": [
+    "ML",
+    "ml",
+    "machine learning",
+    "machine-learning"
+  ],
+  "Natural Language Processing": [
+    "NLP",
+    "nlp"
+  ],
+  "Amazon Web Services": [
+    "AWS",
+    "aws"
+  ],
+  "Microsoft Azure": [
+    "Azure",
+    "azure"
+  ],
+  "Google Cloud Platform": [
+    "GCP",
+    "gcp"
+  ],
+  "Continuous Integration/Continuous Deployment": [
+    "CI/CD",
+    "ci/cd",
+    "CICD",
+    "DevOps pipeline"
+  ],
+  "Infrastructure as Code": [
+    "IaC",
+    "iac"
+  ],
+  "ReactJS": [
+    "React",
+    "react",
+    "React.js",
+    "ReactJS"
+  ],
+  "Node.js": [
+    "Node",
+    "nodejs",
+    "NodeJS",
+    "node.js"
+  ],
+  "FastAPI": [
+    "Fast API",
+    "fastapi"
+  ],
+  "Tableau": [
+    "tableau",
+    "Tableau Desktop"
+  ],
+  "Power BI": [
+    "PowerBI",
+    "power-bi",
+    "powerbi"
+  ],
+  "Figma": [
+    "figma"
+  ],
+  "Adobe XD": [
+    "AdobeXD",
+    "Xd"
+  ],
+  "pandas": [
+    "Pandas",
+    "pd",
+    "pandas library"
+  ],
+  "NumPy": [
+    "numpy",
+    "Numpy",
+    "np"
+  ],
+  "scikit-learn": [
+    "sklearn",
+    "scikit learn",
+    "Scikit-learn"
+  ],
+  "Terraform": [
+    "terraform",
+    "TF"
+  ],
+  "Ansible": [
+    "ansible"
+  ],
+  "Prometheus": [
+    "prometheus"
+  ],
+  "Grafana": [
+    "grafana"
+  ],
+  "JIRA": [
+    "Jira",
+    "jira",
+    "Atlassian JIRA"
+  ],
+  "Confluence": [
+    "confluence"
+  ],
+  "Agile": [
+    "agile",
+    "Scrum",
+    "Kanban",
+    "sprint"
+  ],
+  "SQL": [
+    "sql",
+    "structured query language"
+  ],
+  "Redis": [
+    "redis",
+    "Redis Cache"
+  ]
+}

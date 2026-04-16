@@ -1,0 +1,93 @@
+[
+  {
+    "candidate_id": "C001",
+    "candidate_name": "Priya Nair",
+    "role_title": "Junior Software Engineer",
+    "human_decision": "SHORTLIST",
+    "human_score": 8,
+    "human_notes": "Strong Python/Django, good tests and Docker knowledge. Industry internship. Minor gap in cloud but trajectory is excellent. Recommended for phone screen.",
+    "deal_breaker_triggered": false
+  },
+  {
+    "candidate_id": "C002",
+    "candidate_name": "James Okonkwo",
+    "role_title": "Junior Software Engineer",
+    "human_decision": "SHORTLIST",
+    "human_score": 7,
+    "human_notes": "No formal degree but strong bootcamp + 8 months solid freelance work. Good JS/Node. Python is a gap but trainable. Portfolio demonstrates ability. Recommend phone screen.",
+    "deal_breaker_triggered": false
+  },
+  {
+    "candidate_id": "C003",
+    "candidate_name": "Mei Lin Chen",
+    "role_title": "Junior Software Engineer",
+    "human_decision": "HOLD",
+    "human_score": 5,
+    "human_notes": "IT degree but skills are shallow. Java and Python are academic only. No REST API or Docker experience. Motivated but would need significant mentoring. Hold pending pipeline.",
+    "deal_breaker_triggered": false
+  },
+  {
+    "candidate_id": "C004",
+    "candidate_name": "Rahul Sharma",
+    "role_title": "Junior Software Engineer",
+    "human_decision": "REJECT",
+    "human_score": 3,
+    "human_notes": "Mechanical eng background. Python is basic scripting only (openpyxl). No web frameworks, no REST APIs, no Git projects. Career change intent is noted but current gap is too large for a junior SE role.",
+    "deal_breaker_triggered": false
+  },
+  {
+    "candidate_id": "C005",
+    "candidate_name": "Sophie Dubois",
+    "role_title": "Junior Software Engineer",
+    "human_decision": "REJECT",
+    "human_score": 1,
+    "human_notes": "Marketing professional with no programming experience of any kind. Applying to the wrong role. Automatic reject per deal-breaker criteria.",
+    "deal_breaker_triggered": true,
+    "deal_breaker_reason": "No demonstrable programming experience in any language"
+  },
+  {
+    "candidate_id": "C006",
+    "candidate_name": "Daniel Kowalski",
+    "role_title": "Junior Software Engineer",
+    "human_decision": "SHORTLIST",
+    "human_score": 9,
+    "human_notes": "Strongest applicant. 2 years FastAPI production experience, excellent tests, Docker, PostgreSQL. First class CS degree. Clear communicator (engineering blog posts). Fast track to technical interview.",
+    "deal_breaker_triggered": false
+  },
+  {
+    "candidate_id": "C007",
+    "candidate_name": "Aisha Mohammed",
+    "role_title": "Junior Software Engineer",
+    "human_decision": "SHORTLIST",
+    "human_score": 7,
+    "human_notes": "Good CS graduate. NHS placement gives real-world context. Flask + PostgreSQL + Docker basics. Top 15% of cohort academically. No REST API-specific project but strong fundamentals. Recommend phone screen.",
+    "deal_breaker_triggered": false
+  },
+  {
+    "candidate_id": "C008",
+    "candidate_name": "Tom Nguyen",
+    "role_title": "Data Analyst",
+    "human_decision": "SHORTLIST",
+    "human_score": 8,
+    "human_notes": "Strong Stats degree + Python (pandas) + SQL + Tableau. Industry experience at RetailConnect. Presentation to commercial director shows stakeholder skills. Good fit. Phone screen recommended.",
+    "deal_breaker_triggered": false
+  },
+  {
+    "candidate_id": "C009",
+    "candidate_name": "Fatima Al-Hassan",
+    "role_title": "Data Analyst",
+    "human_decision": "SHORTLIST",
+    "human_score": 8,
+    "human_notes": "Economics background with strong SQL and Power BI. Quantitative degree. Good insurance domain experience. Python is weak (self-teaching) but SQL + BI + statistics foundations are strong. Recommend phone screen.",
+    "deal_breaker_triggered": false
+  },
+  {
+    "candidate_id": "C010",
+    "candidate_name": "Luca Bianchi",
+    "role_title": "Data Analyst",
+    "human_decision": "HOLD",
+    "human_score": 5,
+    "human_notes": "Marketing background. Excel and GA experience is fine but SQL is 3 months beginner and Python is 1 month. Not ready for our data analyst role without significant upskilling. Hold for 6 months; could reapply with more SQL experience.",
+    "deal_breaker_triggered": false
+  }
+]

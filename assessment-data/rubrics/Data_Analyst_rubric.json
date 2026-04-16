@@ -1,0 +1,110 @@
+{
+  "role_title": "Data Analyst",
+  "jd_id": "JD002",
+  "seniority": "junior-mid",
+  "deal_breakers": [
+    "Degree with no quantitative component AND no analytical project experience",
+    "No SQL or data analysis tool experience whatsoever"
+  ],
+  "essential_skills": [
+    {
+      "skill": "SQL proficiency",
+      "weight": "high",
+      "evidence_keywords": [
+        "SQL",
+        "PostgreSQL",
+        "MySQL",
+        "BigQuery",
+        "query",
+        "JOIN",
+        "CTE",
+        "window function"
+      ]
+    },
+    {
+      "skill": "Python for data analysis",
+      "weight": "high",
+      "evidence_keywords": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "matplotlib",
+        "Jupyter"
+      ]
+    },
+    {
+      "skill": "Excel advanced",
+      "weight": "medium",
+      "evidence_keywords": [
+        "Excel",
+        "pivot",
+        "VLOOKUP",
+        "INDEX-MATCH",
+        "dashboard"
+      ]
+    },
+    {
+      "skill": "BI / data visualisation tool",
+      "weight": "high",
+      "evidence_keywords": [
+        "Tableau",
+        "Power BI",
+        "Data Studio",
+        "Looker",
+        "dashboard"
+      ]
+    },
+    {
+      "skill": "Statistical understanding",
+      "weight": "medium",
+      "evidence_keywords": [
+        "statistics",
+        "regression",
+        "correlation",
+        "hypothesis",
+        "distribution",
+        "A/B test"
+      ]
+    },
+    {
+      "skill": "Communication of findings",
+      "weight": "medium",
+      "evidence_keywords": [
+        "presentation",
+        "stakeholder",
+        "report",
+        "findings",
+        "insights"
+      ]
+    }
+  ],
+  "desirable_skills": [
+    {
+      "skill": "Both Python AND SQL (not just one)",
+      "weight": "high"
+    },
+    {
+      "skill": "Machine learning basics",
+      "weight": "medium"
+    },
+    {
+      "skill": "Cloud data warehouse (BigQuery, Snowflake)",
+      "weight": "medium"
+    },
+    {
+      "skill": "dbt or data pipeline tools",
+      "weight": "low"
+    },
+    {
+      "skill": "Senior stakeholder presentations",
+      "weight": "medium"
+    }
+  ],
+  "scoring_guide": {
+    "9-10": "SQL + Python + BI tool + statistics background + stakeholder communication. Industry experience.",
+    "7-8": "Strong in 2 of 3 core tools (SQL/Python/BI). Quantitative degree or strong projects.",
+    "5-6": "One core tool well, others partial. Quantitative background helps. Career changer with clear trajectory.",
+    "3-4": "Analytical instincts but missing most technical tools. High training investment needed.",
+    "1-2": "No quantitative background or tools. Deal-breaker triggered."
+  }
+}

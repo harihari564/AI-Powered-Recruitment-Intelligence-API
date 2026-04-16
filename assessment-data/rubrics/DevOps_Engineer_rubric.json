@@ -1,0 +1,116 @@
+{
+  "role_title": "DevOps Engineer",
+  "jd_id": "JD003",
+  "seniority": "mid",
+  "deal_breakers": [
+    "No Docker or Kubernetes experience of any kind",
+    "No Linux command line experience",
+    "Exclusively front-end/mobile background with no infrastructure",
+    "No CI/CD experience of any kind"
+  ],
+  "essential_skills": [
+    {
+      "skill": "Docker hands-on",
+      "weight": "high",
+      "evidence_keywords": [
+        "Docker",
+        "Dockerfile",
+        "container",
+        "multi-stage",
+        "Compose"
+      ]
+    },
+    {
+      "skill": "Kubernetes experience",
+      "weight": "high",
+      "evidence_keywords": [
+        "Kubernetes",
+        "k8s",
+        "EKS",
+        "AKS",
+        "GKE",
+        "kubectl",
+        "Helm",
+        "CKA",
+        "cluster"
+      ]
+    },
+    {
+      "skill": "CI/CD pipeline",
+      "weight": "high",
+      "evidence_keywords": [
+        "CI/CD",
+        "GitHub Actions",
+        "GitLab CI",
+        "Jenkins",
+        "pipeline",
+        "deploy"
+      ]
+    },
+    {
+      "skill": "AWS or Azure",
+      "weight": "high",
+      "evidence_keywords": [
+        "AWS",
+        "EC2",
+        "EKS",
+        "S3",
+        "RDS",
+        "Lambda",
+        "Azure",
+        "cloud"
+      ]
+    },
+    {
+      "skill": "Linux proficiency",
+      "weight": "high",
+      "evidence_keywords": [
+        "Linux",
+        "Ubuntu",
+        "RHEL",
+        "Bash",
+        "shell",
+        "command line"
+      ]
+    },
+    {
+      "skill": "Scripting (Python or Bash)",
+      "weight": "medium",
+      "evidence_keywords": [
+        "Bash",
+        "Python",
+        "script",
+        "automation"
+      ]
+    }
+  ],
+  "desirable_skills": [
+    {
+      "skill": "Terraform",
+      "weight": "high"
+    },
+    {
+      "skill": "GitOps (ArgoCD / Flux)",
+      "weight": "medium"
+    },
+    {
+      "skill": "Monitoring stack (Prometheus/Grafana/ELK)",
+      "weight": "medium"
+    },
+    {
+      "skill": "Networking (VPCs, load balancers, DNS)",
+      "weight": "medium"
+    },
+    {
+      "skill": "AWS/Azure certifications or CKA",
+      "weight": "medium"
+    }
+  ],
+  "scoring_guide": {
+    "9-10": "Docker + K8s + CI/CD + AWS/Azure + Linux + Terraform. Production experience. Strong.",
+    "7-8": "Docker + K8s + CI/CD + cloud. May lack Terraform. Solid foundation.",
+    "5-6": "Strong in some areas (e.g. Linux/networking) but gaps in K8s or cloud. Good trajectory.",
+    "3-4": "Basic Docker or Linux only. Major gaps. Not ready for production infrastructure.",
+    "1-2": "No infrastructure experience. Deal-breaker triggered."
+  }
+}

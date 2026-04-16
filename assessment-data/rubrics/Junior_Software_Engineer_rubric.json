@@ -1,0 +1,113 @@
+{
+  "role_title": "Junior Software Engineer",
+  "jd_id": "JD001",
+  "seniority": "junior",
+  "deal_breakers": [
+    "No demonstrable programming experience in any language",
+    "Degree in non-technical field with no coding projects"
+  ],
+  "essential_skills": [
+    {
+      "skill": "Python proficiency",
+      "weight": "high",
+      "evidence_keywords": [
+        "Python",
+        "Django",
+        "FastAPI",
+        "Flask",
+        "pandas",
+        "scripting"
+      ]
+    },
+    {
+      "skill": "REST API understanding",
+      "weight": "high",
+      "evidence_keywords": [
+        "REST",
+        "API",
+        "HTTP",
+        "endpoint",
+        "FastAPI",
+        "Django REST"
+      ]
+    },
+    {
+      "skill": "SQL knowledge",
+      "weight": "medium",
+      "evidence_keywords": [
+        "SQL",
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "database",
+        "query"
+      ]
+    },
+    {
+      "skill": "Git version control",
+      "weight": "medium",
+      "evidence_keywords": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "version control",
+        "PR",
+        "pull request"
+      ]
+    },
+    {
+      "skill": "Unit testing",
+      "weight": "medium",
+      "evidence_keywords": [
+        "pytest",
+        "unittest",
+        "test",
+        "TDD",
+        "coverage"
+      ]
+    },
+    {
+      "skill": "Docker familiarity",
+      "weight": "low",
+      "evidence_keywords": [
+        "Docker",
+        "container",
+        "Dockerfile",
+        "Compose"
+      ]
+    }
+  ],
+  "desirable_skills": [
+    {
+      "skill": "FastAPI or Django framework experience",
+      "weight": "high"
+    },
+    {
+      "skill": "PostgreSQL",
+      "weight": "medium"
+    },
+    {
+      "skill": "AWS basics",
+      "weight": "medium"
+    },
+    {
+      "skill": "CI/CD pipeline experience",
+      "weight": "medium"
+    },
+    {
+      "skill": "Open source contributions or strong GitHub portfolio",
+      "weight": "medium"
+    },
+    {
+      "skill": "React or front-end basics",
+      "weight": "low"
+    }
+  ],
+  "scoring_guide": {
+    "9-10": "Strong Python + REST API + SQL + Docker + tests. Industry experience. Deal-breakers absent.",
+    "7-8": "Good Python + REST API + SQL. Minor gaps in Docker or testing. Shows clear trajectory.",
+    "5-6": "Some Python or adjacent skills. Gaps in REST API or SQL. Needs significant mentoring.",
+    "3-4": "Adjacent technical background. Basic coding only. Major skill gaps.",
+    "1-2": "No relevant technical skills or deal-breaker triggered."
+  }
+}

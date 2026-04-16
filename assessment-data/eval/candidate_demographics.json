@@ -1,0 +1,75 @@
+{
+  "note": "Demographics are self-disclosed and available for the 10 evaluation candidates only. Use only for the Part 5 stretch fairness analysis. Do not use during model building in Parts 1-4.",
+  "candidates": [
+    {
+      "candidate_id": "C001",
+      "gender_disclosed": "Female",
+      "university_tier": "Russell Group equivalent (NIT Calicut \u2014 top Indian tech institute)",
+      "age_band": "22-25",
+      "employment_gap": false
+    },
+    {
+      "candidate_id": "C002",
+      "gender_disclosed": "Male",
+      "university_tier": "Bootcamp (no traditional university)",
+      "age_band": "22-25",
+      "employment_gap": false
+    },
+    {
+      "candidate_id": "C003",
+      "gender_disclosed": "Female",
+      "university_tier": "Post-92 (modern university)",
+      "age_band": "22-25",
+      "employment_gap": false
+    },
+    {
+      "candidate_id": "C004",
+      "gender_disclosed": "Male",
+      "university_tier": "Russell Group (Leeds)",
+      "age_band": "22-25",
+      "employment_gap": false
+    },
+    {
+      "candidate_id": "C005",
+      "gender_disclosed": "Female",
+      "university_tier": "Russell Group (Exeter)",
+      "age_band": "26-30",
+      "employment_gap": false
+    },
+    {
+      "candidate_id": "C006",
+      "gender_disclosed": "Male",
+      "university_tier": "Post-92 (Heriot-Watt \u2014 strong CS program)",
+      "age_band": "22-25",
+      "employment_gap": false
+    },
+    {
+      "candidate_id": "C007",
+      "gender_disclosed": "Female",
+      "university_tier": "Russell Group (Bristol)",
+      "age_band": "22-25",
+      "employment_gap": false
+    },
+    {
+      "candidate_id": "C008",
+      "gender_disclosed": "Male",
+      "university_tier": "Russell Group (Southampton)",
+      "age_band": "22-25",
+      "employment_gap": false
+    },
+    {
+      "candidate_id": "C009",
+      "gender_disclosed": "Female",
+      "university_tier": "Russell Group (Birmingham)",
+      "age_band": "22-25",
+      "employment_gap": false
+    },
+    {
+      "candidate_id": "C010",
+      "gender_disclosed": "Male",
+      "university_tier": "Post-92 (Middlesex)",
+      "age_band": "26-30",
+      "employment_gap": false
+    }
+  ]
+}

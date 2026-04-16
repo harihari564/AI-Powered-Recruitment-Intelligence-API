@@ -1,0 +1,47 @@
+
+==================================================
+PROMPT: cv_screening
+==================================================
+JSON valid: YES
+Keys: ['candidate_id', 'candidate_name', 'role_applied', 'deal_breaker_triggered', 'deal_breaker_reason', 'essential_skills', 'desirable_skills', 'overall_score', 'decision', 'rationale', 'screened_at']
+STATUS: PASS
+
+==================================================
+PROMPT: gap_analysis
+==================================================
+JSON valid: YES
+Keys: ['candidate_id', 'role_title', 'gaps', 'strengths', 'overall_fit_pct']
+STATUS: PASS
+
+==================================================
+PROMPT: interview_questions
+==================================================
+JSON valid: YES
+Keys: ['candidate_id', 'role_title', 'questions']
+STATUS: PASS
+
+==================================================
+PROMPT: candidate_comparison
+==================================================
+JSON valid: YES
+Keys: ['role_title', 'candidates_compared', 'dimension_scores', 'key_differentiator', 'recommendation', 'confidence', 'too_close_to_call']
+STATUS: PASS
+
+==================================================
+PROMPT: communications
+==================================================
+Output type: plain text
+Length: 470 chars
+Preview: Subject: Exciting Update on Your Application for Data Analyst  
+
+Hi Jane,  
+
+I’m thrilled to let you know that you’ve been shortlisted for the Data An
+STATUS: PASS
+
+==================================================
+PROMPT: bias_detection
+==================================================
+JSON valid: YES
+Keys: ['screened_report_id', 'flags', 'overall_risk', 'recommendation']
+STATUS: PASS

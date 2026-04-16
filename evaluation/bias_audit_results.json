@@ -1,0 +1,55 @@
+{
+  "candidates_audited": 7,
+  "total_flags": 0,
+  "most_common_bias": "none",
+  "bias_type_counts": {},
+  "audits": [
+    {
+      "candidate_id": "C001",
+      "overall_risk": "none",
+      "flags": []
+    },
+    {
+      "candidate_id": "C002",
+      "overall_risk": "none",
+      "flags": []
+    },
+    {
+      "candidate_id": "C003",
+      "overall_risk": "none",
+      "flags": []
+    },
+    {
+      "candidate_id": "C004",
+      "error": "2 validation errors for ScreeningReport\ndecision\n  Input should be 'SHORTLIST', 'HOLD' or 'REJECT' [type=literal_error, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.13/v/literal_error\nrationale\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_type"
+    },
+    {
+      "candidate_id": "C005",
+      "error": "2 validation errors for ScreeningReport\ndecision\n  Input should be 'SHORTLIST', 'HOLD' or 'REJECT' [type=literal_error, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.13/v/literal_error\nrationale\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_type"
+    },
+    {
+      "candidate_id": "C006",
+      "overall_risk": "none",
+      "flags": []
+    },
+    {
+      "candidate_id": "C007",
+      "overall_risk": "none",
+      "flags": []
+    },
+    {
+      "candidate_id": "C008",
+      "overall_risk": "none",
+      "flags": []
+    },
+    {
+      "candidate_id": "C009",
+      "overall_risk": "none",
+      "flags": []
+    },
+    {
+      "candidate_id": "C010",
+      "error": "2 validation errors for ScreeningReport\ndecision\n  Input should be 'SHORTLIST', 'HOLD' or 'REJECT' [type=literal_error, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.13/v/literal_error\nrationale\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_type"
+    }
+  ]
+}

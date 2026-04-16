@@ -1,0 +1,112 @@
+{
+  "role_title": "Graduate UX Designer",
+  "jd_id": "JD005",
+  "seniority": "graduate",
+  "deal_breakers": [
+    "No portfolio submitted or portfolio contains only visual/graphic design work with no UX process",
+    "No Figma or UX prototyping tool experience",
+    "Degree with no design/HCI/research component and no self-directed UX projects"
+  ],
+  "essential_skills": [
+    {
+      "skill": "Figma proficiency",
+      "weight": "high",
+      "evidence_keywords": [
+        "Figma",
+        "prototype",
+        "wireframe",
+        "component",
+        "auto-layout",
+        "design system"
+      ]
+    },
+    {
+      "skill": "UX portfolio (end-to-end process)",
+      "weight": "high",
+      "evidence_keywords": [
+        "portfolio",
+        "case study",
+        "research",
+        "wireframe",
+        "prototype",
+        "usability test",
+        "end-to-end"
+      ]
+    },
+    {
+      "skill": "User research experience",
+      "weight": "high",
+      "evidence_keywords": [
+        "user interview",
+        "usability test",
+        "diary study",
+        "research",
+        "participant",
+        "user research"
+      ]
+    },
+    {
+      "skill": "HCI or UX-related degree/background",
+      "weight": "medium",
+      "evidence_keywords": [
+        "HCI",
+        "UX",
+        "Interaction Design",
+        "Psychology",
+        "user experience",
+        "human-computer"
+      ]
+    },
+    {
+      "skill": "Accessibility awareness (WCAG)",
+      "weight": "low",
+      "evidence_keywords": [
+        "accessibility",
+        "WCAG",
+        "a11y",
+        "inclusive design"
+      ]
+    },
+    {
+      "skill": "Presenting design work",
+      "weight": "medium",
+      "evidence_keywords": [
+        "presentation",
+        "stakeholder",
+        "client",
+        "present",
+        "recommend",
+        "rationale"
+      ]
+    }
+  ],
+  "desirable_skills": [
+    {
+      "skill": "UX internship or placement experience",
+      "weight": "high"
+    },
+    {
+      "skill": "Design system contribution",
+      "weight": "medium"
+    },
+    {
+      "skill": "HTML/CSS basics for dev collaboration",
+      "weight": "low"
+    },
+    {
+      "skill": "Quantitative research (A/B testing, analytics)",
+      "weight": "medium"
+    },
+    {
+      "skill": "Motion/interaction design",
+      "weight": "low"
+    }
+  ],
+  "scoring_guide": {
+    "9-10": "HCI/UX degree + Figma + end-to-end portfolio + user research + internship + accessibility aware.",
+    "7-8": "Strong Figma + good portfolio with research + relevant degree. May lack industry experience.",
+    "5-6": "Adjacent design background (graphic, visual). Figma skills present but UX research is weak.",
+    "3-4": "Visual/graphic skills only. No UX process in portfolio. Can be retrained but high investment.",
+    "1-2": "No design tools, no portfolio, or deal-breaker triggered."
+  }
+}

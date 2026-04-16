@@ -1,0 +1,115 @@
+{
+  "role_title": "Business Analyst",
+  "jd_id": "JD004",
+  "seniority": "junior-mid",
+  "deal_breakers": [
+    "No evidence of requirements gathering or process analysis work",
+    "No JIRA or equivalent project management tool experience"
+  ],
+  "essential_skills": [
+    {
+      "skill": "Requirements gathering experience",
+      "weight": "high",
+      "evidence_keywords": [
+        "requirements",
+        "user stories",
+        "acceptance criteria",
+        "workshop",
+        "elicitation",
+        "stakeholder"
+      ]
+    },
+    {
+      "skill": "JIRA proficiency",
+      "weight": "high",
+      "evidence_keywords": [
+        "JIRA",
+        "Confluence",
+        "backlog",
+        "sprint",
+        "ticket",
+        "epics",
+        "user story"
+      ]
+    },
+    {
+      "skill": "Process documentation",
+      "weight": "high",
+      "evidence_keywords": [
+        "process map",
+        "swimlane",
+        "flow diagram",
+        "Lucidchart",
+        "Visio",
+        "BRD",
+        "FRD"
+      ]
+    },
+    {
+      "skill": "Stakeholder management",
+      "weight": "medium",
+      "evidence_keywords": [
+        "stakeholder",
+        "workshop",
+        "meeting",
+        "presentation",
+        "director",
+        "senior",
+        "sponsor"
+      ]
+    },
+    {
+      "skill": "Agile understanding",
+      "weight": "medium",
+      "evidence_keywords": [
+        "agile",
+        "Scrum",
+        "Kanban",
+        "sprint",
+        "retrospective",
+        "stand-up"
+      ]
+    },
+    {
+      "skill": "Written communication",
+      "weight": "medium",
+      "evidence_keywords": [
+        "documentation",
+        "report",
+        "written",
+        "Confluence",
+        "BRD",
+        "clear communication"
+      ]
+    }
+  ],
+  "desirable_skills": [
+    {
+      "skill": "BCS Business Analysis qualification",
+      "weight": "medium"
+    },
+    {
+      "skill": "Consultancy or change management experience",
+      "weight": "high"
+    },
+    {
+      "skill": "SQL or data analysis exposure",
+      "weight": "medium"
+    },
+    {
+      "skill": "UAT management experience",
+      "weight": "medium"
+    },
+    {
+      "skill": "Senior stakeholder management",
+      "weight": "high"
+    }
+  ],
+  "scoring_guide": {
+    "9-10": "Formal BA experience + JIRA + process docs + stakeholder mgmt + agile. Ideally BCS certified.",
+    "7-8": "Strong requirements + JIRA + some process docs. May be titled coordinator but doing BA work.",
+    "5-6": "Adjacent role (admin, coordinator) with some overlap. Limited formal BA tools. Needs development.",
+    "3-4": "General business background. Minimal BA-specific skills. Very high training investment.",
+    "1-2": "No BA-adjacent experience. Deal-breaker triggered."
+  }
+}

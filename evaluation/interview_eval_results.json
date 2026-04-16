@@ -1,0 +1,278 @@
+{
+  "packs_evaluated": 5,
+  "question_count_accuracy_pct": 100.0,
+  "open_ended_rate_pct": 77.5,
+  "evidence_accuracy_pct": 100.0,
+  "results": [
+    {
+      "candidate_id": "C001",
+      "role_title": "Junior Software Engineer",
+      "total_questions": 8,
+      "type_distribution": {
+        "competency": 3,
+        "technical": 3,
+        "situational": 2
+      },
+      "count_correct": true,
+      "open_ended_rate": 0.75,
+      "questions": [
+        {
+          "text": "Tell me about a time you had to quickly adapt to a new technology or tool, such as Redis caching, during your role at TechCorp Solutions.",
+          "type": "competency",
+          "evidence": "Reduced API response time by 30% by introducing Redis caching on high-traffic endpoints."
+        },
+        {
+          "text": "Can you describe how you collaborated within your 6-person agile team at TechCorp Solutions to deliver production-quality code?",
+          "type": "competency",
+          "evidence": "Collaborated in a 6-person agile team using JIRA, GitHub, and weekly sprint reviews."
+        },
+        {
+          "text": "Tell me about a time you improved an existing process, such as increasing test coverage from 42% to 78%, and the impact it had on your team or project.",
+          "type": "competency",
+          "evidence": "Wrote unit and integration tests (pytest, factory_boy) bringing coverage from 42% to 78%."
+        },
+        {
+          "text": "Walk me through how you implemented Redis caching on high-traffic endpoints to reduce API response time by 30%.",
+          "type": "technical",
+          "evidence": "Reduced API response time by 30% by introducing Redis caching on high-traffic endpoints."
+        },
+        {
+          "text": "Can you explain how you containerized services with Docker and deployed them to AWS EC2 during your time at TechCorp Solutions?",
+          "type": "technical",
+          "evidence": "Deployed containerised services to AWS EC2 using Docker and basic CI/CD with GitHub Actions."
+        },
+        {
+          "text": "How did you design and implement the real-time task management API for your final year project using Django REST Framework and WebSockets?",
+          "type": "technical",
+          "evidence": "Final year project: Real-time task management API (Django REST Framework + WebSockets)."
+        },
+        {
+          "text": "Given your experience building OpenBudget with FastAPI and PostgreSQL, how would you scale it to handle 1 million daily active users?",
+          "type": "situational",
+          "evidence": "Open-source FastAPI application with JWT auth, PostgreSQL, and a React dashboard. Fully containerised with Docker Compose and deployed on Railway."
+        },
+        {
+          "text": "If you were tasked with deploying a new Django application to AWS using Kubernetes instead of Docker, how would you approach the migration process?",
+          "type": "situational",
+          "evidence": "Deployed containerised services to AWS EC2 using Docker and basic CI/CD with GitHub Actions."
+        }
+      ]
+    },
+    {
+      "candidate_id": "C002",
+      "role_title": "Junior Software Engineer",
+      "total_questions": 8,
+      "type_distribution": {
+        "competency": 3,
+        "technical": 3,
+        "situational": 2
+      },
+      "count_correct": true,
+      "open_ended_rate": 0.75,
+      "questions": [
+        {
+          "text": "Tell me about a time you had to manage project scope and delivery timelines independently. How did you ensure the project stayed on track?",
+          "type": "competency",
+          "evidence": "Managed project scope, requirements gathering, and delivery timelines independently as a freelance web developer."
+        },
+        {
+          "text": "Can you share an example of how you collaborated with others during your bootcamp final project? What challenges did you face, and how did you overcome them?",
+          "type": "competency",
+          "evidence": "Collaborative recipe-sharing platform developed during Northcoders bootcamp."
+        },
+        {
+          "text": "Describe a time when you had to quickly learn and apply a new skill or technology, such as Python, during your career transition into tech. How did you approach the learning process?",
+          "type": "competency",
+          "evidence": "Learning Python as part of skills development after transitioning from warehouse operative to tech."
+        },
+        {
+          "text": "Walk me through how you integrated Stripe payments, SendGrid email, and Google Maps API into a local events platform. What were the key technical challenges, and how did you solve them?",
+          "type": "technical",
+          "evidence": "Integrated Stripe payments, SendGrid email, and Google Maps API for a local events platform as a freelance web developer."
+        },
+        {
+          "text": "How would you design a REST API for a simple recipe-sharing platform? What HTTP methods and status codes would you use, and why?",
+          "type": "technical",
+          "evidence": "Final project at bootcamp involved building a recipe-sharing platform with REST APIs."
+        },
+        {
+          "text": "Can you explain how you set up CI/CD pipelines using GitHub Actions for your freelance projects? What benefits did this bring to your workflow?",
+          "type": "technical",
+          "evidence": "Set up basic CI/CD pipelines using GitHub Actions for freelance web development projects."
+        },
+        {
+          "text": "Given your experience building LocalEats, how would you scale the platform to handle 10x the current user base? What changes would you make to the backend and deployment process?",
+          "type": "situational",
+          "evidence": "Built LocalEats, a full-stack restaurant discovery platform deployed on Vercel and Railway."
+        },
+        {
+          "text": "Imagine you are tasked with building a new feature for a Django-based application that requires integrating an external Python library. How would you approach this task, given your current Python knowledge and experience?",
+          "type": "situational",
+          "evidence": "Proficiency in Python: learning functions, classes, exceptions, and external libraries."
+        }
+      ]
+    },
+    {
+      "candidate_id": "C006",
+      "role_title": "Junior Software Engineer",
+      "total_questions": 8,
+      "type_distribution": {
+        "competency": 3,
+        "technical": 3,
+        "situational": 2
+      },
+      "count_correct": true,
+      "open_ended_rate": 0.75,
+      "questions": [
+        {
+          "text": "Tell me about a time you had to optimise database queries to improve performance. How did you approach reducing p95 latency from 800ms to 120ms in your current role?",
+          "type": "competency",
+          "evidence": "Implemented PostgreSQL schema migrations and query optimisation reducing p95 latency from 800ms to 120ms."
+        },
+        {
+          "text": "Can you describe a situation where you led code reviews and shared knowledge with your team? How did your internal engineering blog posts on API design patterns contribute to team development?",
+          "type": "competency",
+          "evidence": "Led bi-weekly code reviews and wrote internal engineering blog posts on API design patterns."
+        },
+        {
+          "text": "Tell me about your experience transitioning from a monolith to microservices architecture. What challenges did you face when writing Dockerfiles and Compose configs, and how did you overcome them?",
+          "type": "competency",
+          "evidence": "Contributed to the team's move from monolith to Docker-based microservices \u2014 wrote Dockerfiles and Compose configs."
+        },
+        {
+          "text": "Walk me through how you designed and built payment processing microservices using FastAPI. What were the key considerations for handling 10k+ transactions per day?",
+          "type": "technical",
+          "evidence": "Designed and built payment processing microservices using FastAPI, handling 10k+ transactions/day."
+        },
+        {
+          "text": "How did you implement comprehensive test suites using pytest and hypothesis to achieve 91% coverage on critical paths? What challenges did you encounter during testing?",
+          "type": "technical",
+          "evidence": "Built comprehensive test suites (pytest, hypothesis) achieving 91% coverage on critical paths."
+        },
+        {
+          "text": "Can you explain how your open-source library, EventSourcing-PY, implements event sourcing patterns with PostgreSQL persistence? What design decisions did you make to ensure its maintainability?",
+          "type": "technical",
+          "evidence": "EventSourcing-PY \u2014 Open Source Library: Python library for event sourcing patterns with PostgreSQL persistence."
+        },
+        {
+          "text": "Given your experience with Docker-based microservices, how would you approach deploying a FastAPI service on AWS using Kubernetes? What steps would you take to ensure scalability and reliability?",
+          "type": "situational",
+          "evidence": "Experience with Docker, Docker Compose, AWS Lambda (basic), and FastAPI."
+        },
+        {
+          "text": "If tasked with improving the REST API design for a legacy system, how would you apply the patterns you've written about in your engineering blog posts? What would be your priorities for improvement?",
+          "type": "situational",
+          "evidence": "Wrote internal engineering blog posts on API design patterns."
+        }
+      ]
+    },
+    {
+      "candidate_id": "C007",
+      "role_title": "Junior Software Engineer",
+      "total_questions": 8,
+      "type_distribution": {
+        "competency": 3,
+        "technical": 3,
+        "situational": 2
+      },
+      "count_correct": true,
+      "open_ended_rate": 0.875,
+      "questions": [
+        {
+          "text": "Tell me about a time you had to quickly learn a new technology or framework, such as Flask, during your placement year. How did you approach it and what was the outcome?",
+          "type": "competency",
+          "evidence": "Worked on an internal Python/Flask application for NHS appointment scheduling during placement year."
+        },
+        {
+          "text": "Describe a situation where you collaborated with a cross-functional agile team during your placement year. What challenges did you face and how did you ensure effective communication?",
+          "type": "competency",
+          "evidence": "Attended daily standups and sprint planning sessions in a cross-functional agile team."
+        },
+        {
+          "text": "Can you share an example of how you improved legacy code during your placement year, such as fixing bugs or adding unit tests? What was the impact of your work?",
+          "type": "competency",
+          "evidence": "Fixed 25+ bugs, wrote documentation, and added unit tests to legacy code during placement year."
+        },
+        {
+          "text": "Walk me through how you implemented WebSocket support in your final year project, CollaboEdit. What challenges did you encounter and how did you resolve them?",
+          "type": "technical",
+          "evidence": "Final year project: REST API for real-time collaborative editing (Flask + WebSockets)."
+        },
+        {
+          "text": "Explain how you designed the REST API for your final year project. How did you decide on the HTTP methods, status codes, and request/response structure?",
+          "type": "technical",
+          "evidence": "Final year project: REST API for real-time collaborative editing."
+        },
+        {
+          "text": "How would you approach optimizing a PostgreSQL database for an application like CollaboEdit? What specific techniques or tools would you use?",
+          "type": "technical",
+          "evidence": "Experience with PostgreSQL and SQLite; CollaboEdit project involved backend development."
+        },
+        {
+          "text": "Given your experience with Flask during your placement year, how would you adapt to working with FastAPI in this role? What similarities and differences would you anticipate?",
+          "type": "situational",
+          "evidence": "Worked on a Python/Flask application for NHS appointment scheduling."
+        },
+        {
+          "text": "Imagine you were tasked with deploying CollaboEdit on AWS using Docker and Kubernetes. How would you approach this, and what steps would you take to ensure scalability and reliability?",
+          "type": "situational",
+          "evidence": "Final year project involved backend development; role requires deployment on AWS using Docker and Kubernetes."
+        }
+      ]
+    },
+    {
+      "candidate_id": "C008",
+      "role_title": "Data Analyst",
+      "total_questions": 8,
+      "type_distribution": {
+        "competency": 3,
+        "technical": 3,
+        "situational": 2
+      },
+      "count_correct": true,
+      "open_ended_rate": 0.75,
+      "questions": [
+        {
+          "text": "Tell me about a time you had to present complex statistical findings to non-technical stakeholders. How did you ensure your recommendations were clear and actionable?",
+          "type": "competency",
+          "evidence": "Presented quarterly insights to the commercial director, translating statistical findings into plain-English recommendations."
+        },
+        {
+          "text": "Describe a situation where you had to automate a repetitive task. What challenges did you face, and how did you overcome them?",
+          "type": "competency",
+          "evidence": "Automated monthly reporting pipeline reducing manual effort from 8 hours to 45 minutes."
+        },
+        {
+          "text": "Can you share an example of a project where you worked with large datasets? How did you ensure data quality and accuracy during the analysis?",
+          "type": "competency",
+          "evidence": "Used Python/pandas to clean and transform 3 years of transactional data for a cohort analysis project."
+        },
+        {
+          "text": "Walk me through how you wrote SQL queries using CTEs and window functions to analyze customer purchase patterns. What insights did you uncover?",
+          "type": "technical",
+          "evidence": "Wrote complex SQL queries (CTEs, window functions) to analyze customer purchase patterns."
+        },
+        {
+          "text": "How did you approach building weekly sales performance dashboards in Tableau? What specific features or visualizations did you include to make them effective for regional managers?",
+          "type": "technical",
+          "evidence": "Built weekly sales performance dashboards in Tableau viewed by 50+ regional managers."
+        },
+        {
+          "text": "Can you explain the methodology behind your dissertation on predicting customer churn using survival analysis? How might you apply similar techniques to a retail dataset?",
+          "type": "technical",
+          "evidence": "Dissertation: Predicting customer churn using survival analysis."
+        },
+        {
+          "text": "Given your experience automating reporting pipelines, how would you approach designing a similar pipeline for a client with fragmented data sources and inconsistent formats?",
+          "type": "situational",
+          "evidence": "Automated monthly reporting pipeline reducing manual effort from 8 hours to 45 minutes."
+        },
+        {
+          "text": "Imagine you are tasked with scaling your UK Housing Price Analyser project to include 20 years of data and additional metrics like rental yields. How would you approach this expansion?",
+          "type": "situational",
+          "evidence": "UK Housing Price Analyser: Python analysis of 5 years of Land Registry data with interactive Plotly charts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "total": 7,
+  "decision_accuracy_pct": 85.7,
+  "score_mae": 0.71,
+  "deal_breaker_precision_pct": 100.0,
+  "results": [
+    {
+      "candidate_id": "C001",
+      "role_title": "Junior Software Engineer",
+      "system_decision": "SHORTLIST",
+      "human_decision": "SHORTLIST",
+      "system_score": 8,
+      "human_score": 8,
+      "match": true,
+      "score_error": 0,
+      "rationale": "Priya Nair demonstrates strong technical skills in Python, Django, and REST API development, along with practical experience in deploying containerized services and using cloud platforms. Her educational background and project work further reinforce her suitability for the Junior Software Engineer role.",
+      "mismatch_reason": ""
+    },
+    {
+      "candidate_id": "C002",
+      "role_title": "Junior Software Engineer",
+      "system_decision": "SHORTLIST",
+      "human_decision": "SHORTLIST",
+      "system_score": 8,
+      "human_score": 7,
+      "match": true,
+      "score_error": 1,
+      "rationale": "James demonstrates strong proficiency in essential skills like JavaScript, React, Node.js, and SQL, with practical project experience. While some desirable skills like TypeScript and Python are only partially evidenced, his solid foundation and proactive learning make him a strong candidate for the role.",
+      "mismatch_reason": ""
+    },
+    {
+      "candidate_id": "C003",
+      "role_title": "Junior Software Engineer",
+      "system_decision": "SHORTLIST",
+      "human_decision": "HOLD",
+      "system_score": 7,
+      "human_score": 5,
+      "match": false,
+      "score_error": 2,
+      "rationale": "The candidate demonstrates foundational knowledge in Java, SQL, and web development, which aligns with the essential skills for the role. While some skills are at a basic level, their academic projects and IT support experience indicate potential for growth in a Junior Software Engineer position.",
+      "mismatch_reason": "System:SHORTLIST(7) Human:HOLD(5) \u2014 The candidate demonstrates foundational knowledge in Java, SQL, and web development, which aligns with the essential skills for the role. While some skills are at a basic level, their academic projects and IT support experience indicate potential for growth in a Junior Software Engineer position."
+    },
+    {
+      "candidate_id": "C004",
+      "error": "int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+    },
+    {
+      "candidate_id": "C005",
+      "error": "int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+    },
+    {
+      "candidate_id": "C006",
+      "role_title": "Junior Software Engineer",
+      "system_decision": "SHORTLIST",
+      "human_decision": "SHORTLIST",
+      "system_score": 8,
+      "human_score": 9,
+      "match": true,
+      "score_error": 1,
+      "rationale": "Daniel Kowalski demonstrates strong technical skills in Python, SQL, and backend development, with relevant experience in microservices and testing. His academic background and open-source contributions further reinforce his suitability for the Junior Software Engineer role.",
+      "mismatch_reason": ""
+    },
+    {
+      "candidate_id": "C007",
+      "role_title": "Junior Software Engineer",
+      "system_decision": "SHORTLIST",
+      "human_decision": "SHORTLIST",
+      "system_score": 7,
+      "human_score": 7,
+      "match": true,
+      "score_error": 0,
+      "rationale": "The candidate has relevant academic background and practical experience, including Python and Flask development in an agile environment. Their final year project demonstrates strong technical skills and problem-solving ability.",
+      "mismatch_reason": ""
+    },
+    {
+      "candidate_id": "C008",
+      "role_title": "Data Analyst",
+      "system_decision": "SHORTLIST",
+      "human_decision": "SHORTLIST",
+      "system_score": 7,
+      "human_score": 8,
+      "match": true,
+      "score_error": 1,
+      "rationale": "The candidate demonstrates strong technical skills in Python, SQL, and Tableau, along with relevant experience in data analysis and dashboard creation. Their academic background in Statistics further supports their suitability for the role.",
+      "mismatch_reason": ""
+    },
+    {
+      "candidate_id": "C009",
+      "role_title": "Data Analyst",
+      "system_decision": "SHORTLIST",
+      "human_decision": "SHORTLIST",
+      "system_score": 8,
+      "human_score": 8,
+      "match": true,
+      "score_error": 0,
+      "rationale": "Fatima demonstrates strong proficiency in essential skills such as SQL, Excel, data visualization, and statistical analysis, with clear evidence from her experience and education. While her desirable skills like Python and Tableau are at a basic level, her foundational expertise and relevant projects make her a strong candidate for the role.",
+      "mismatch_reason": ""
+    },
+    {
+      "candidate_id": "C010",
+      "error": "int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+    }
+  ]
+}
