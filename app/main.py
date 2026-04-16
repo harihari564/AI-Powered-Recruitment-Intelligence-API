@@ -1,5 +1,6 @@
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
+
 from app.routers import health, index, screen, interview, compare, comms, chat, shortlist, admin
 
 app = FastAPI(title="TalentLens", version="1.0.0")
