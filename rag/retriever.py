@@ -21,6 +21,7 @@ def jd_db():
     return Chroma(collection_name=JD_COL, embedding_function=get_emb(), persist_directory=CHROMA_DIR)
 
 def get_cv_sections(cid):
+    cid = cid.strip().upper()
     res = cv_db().get(where={"candidate_id": cid}, include=["documents","metadatas"])
     return [{"text": d, "meta": m} for d, m in zip(res.get("documents",[]), res.get("metadatas",[]))]
 

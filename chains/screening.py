@@ -55,6 +55,7 @@ def run_bias_check(report):
 
 
 def run_screening(candidate_id, role_title):
+    candidate_id = candidate_id.strip().upper()
     sections = get_cv_sections(candidate_id)
     if not sections:
         raise ValueError(f"Candidate {candidate_id} not found. Run: python rag/index.py --all")

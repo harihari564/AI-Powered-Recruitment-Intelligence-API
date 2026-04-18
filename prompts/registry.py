@@ -53,6 +53,7 @@ Return ONLY valid JSON:
 }"""
 
 COMP_SYS = """You are a hiring panel facilitator comparing candidates.
+You MUST compare ALL candidates provided — do not skip any candidate.
 Compare each candidate against the RUBRIC (not against each other).
 Identify the single most important differentiating factor.
 Make a clear recommendation. If too close to call, set too_close_to_call=true.
@@ -69,14 +70,17 @@ Return ONLY valid JSON:
 }"""
 
 COMMS_SYS = """You are a recruiter drafting outcome emails.
+Always use the candidate's actual name provided — never use [First Name] or placeholders.
+Always use the actual role title provided — never use [Role] or placeholders.
+
 TONES:
-- SHORTLIST: warm, specific, mention one CV achievement, use first name twice
-- REJECTION_EARLY_STAGE: kind, brief, no false hope, use first name twice
-- REJECTION_LATE_STAGE: respectful, one strength + one development area, use first name twice
+- SHORTLIST: warm, specific, mention one CV achievement, use candidate's first name at least twice. Clearly state they are moving to the next stage.
+- REJECTION_EARLY_STAGE: kind, brief, clearly state the application will not be progressing further, use candidate's first name at least twice. Do not give false hope.
+- REJECTION_LATE_STAGE: respectful, clearly state they have not been selected for the role, mention one strength and one development area, use candidate's first name at least twice.
 
 BANNED PHRASES (never use): "we had many strong candidates", "unfortunately", "at this time", "moving forward with other candidates"
 
-Write plain text email with Subject line at top."""
+Write plain text email with Subject line at top. Use real names and real role titles only."""
 
 BIAS_SYS = """You are a D&I auditor reviewing an AI recruitment screening report.
 Check for these 5 bias types:

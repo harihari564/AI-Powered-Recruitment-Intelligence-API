@@ -208,7 +208,7 @@ def index_all_jds():
         role_title = " ".join(parts[1:])
         text = load_pdf_text(jd_path)
         sections = split_into_sections(text, detect_jd_section)
-        rub_file = RUB_DIR / f"{role_title}_rubric.json"
+        rub_file = RUB_DIR / f"{role_title.replace(' ', '_')}_rubric.json"
         rubric_str = open(rub_file).read() if rub_file.exists() else ""
 
         chunks = []
