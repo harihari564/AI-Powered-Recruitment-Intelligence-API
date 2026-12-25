@@ -1,4 +1,7 @@
 {
+  "note": "Summary recalculated from the saved April 2026 run. The model has not been rerun since the fixes.",
+  "candidates_attempted": 10,
+  "failed": 3,
   "candidates_audited": 7,
   "total_flags": 0,
   "most_common_bias": "none",

@@ -1,15 +1,18 @@
-# Bias Reflection — TalentLens
+# Bias Reflection: TalentLens
 
-## What We Found
+## What the saved run shows
 
-The bias detection chain flagged university prestige bias most frequently across the 10 evaluation candidates. In several reports, candidates from less well-known institutions received lower holistic scores despite meeting all essential skill requirements in the rubric. The chain-of-thought gates helped expose evidence explicitly, but the Gate 4 holistic score still reflected implicit assumptions about institution quality that the rubric did not sanction.
+The run covered 10 candidates. Seven were audited and raised no flags. The other three failed during screening, so they were never audited.
 
-Recency bias was the second most common flag — older experience was described as "dated" even when the skills involved (Python, SQL, REST APIs) remain current and are explicitly required.
+An earlier version of this file described frequent prestige and recency bias flags. The saved results do not support that, so it has been removed.
 
-## True vs False Positives
+## Why zero flags is weak evidence
 
-Approximately 60% of flags were genuine issues. The remaining 40% were false positives where the auditor flagged legitimate rubric-based decisions as potential bias. This is the right default for a safety gate but creates noise. The adversarial prompt framing ("act as a D&I auditor reviewing someone else's work") produced more critical and useful flags than a neutral framing.
+- The audit uses the same model as the screening, so both can share a blind spot.
+- The three candidates that were never audited include both that the human recruiter rejected.
+- Nobody has planted a biased report to confirm that the audit would catch one.
+- In that version, an audit that failed was reported as "no risk". Failed audits are now marked as errors.
 
-## What It Means for Deployment
+## What it means for use
 
-TalentLens should be used as a triage and drafting tool only. Every shortlisting and rejection decision must be reviewed by a qualified human recruiter before any communication is sent. The bias audit gate reduces risk but cannot eliminate it — the underlying model carries biases from its training data that no prompt strategy can fully remove. Score distributions across demographic groups must be monitored regularly in any production deployment.
+Treat TalentLens as a triage and drafting tool. A qualified recruiter must review every decision before a candidate hears anything. The next useful test is a set of reports with known bias written into them, to measure how many the audit finds.

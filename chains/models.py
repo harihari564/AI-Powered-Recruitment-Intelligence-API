@@ -78,8 +78,9 @@ class BiasFlag(BaseModel):
 class BiasAuditReport(BaseModel):
     screened_report_id: str
     flags: List[BiasFlag] = []
-    overall_risk: Literal["none", "low", "medium", "high"]
+    overall_risk: Literal["none", "low", "medium", "high", "unknown"]
     recommendation: str
+    error: Optional[str] = None
 
 
 class ScreeningResponse(BaseModel):

@@ -1,3 +1,7 @@
+# TalentLens
+
+A training project: an API that screens CVs against a role, drafts interview questions and emails, and answers recruiter questions.
+
 ---
 
 ## Setup and Run
@@ -191,14 +195,23 @@ Framing the model as a D&I auditor reviewing someone else's work produced more c
 
 Evaluation scripts are in `evaluation/` and results are saved as JSON files after each run.
 
+**These results are not good yet.** They come from a saved April 2026 run, before the fixes below, on 10 candidates.
+
 | Metric | Result |
 |---|---|
-| Decision accuracy | 85.7% (6/7 candidates matched human recruiter) |
-| Score MAE | 0.71 (average difference from human score) |
-| Deal-breaker precision | 100% (all deal-breakers correctly identified) |
-| Question count accuracy | 100% (all packs had exactly 8 questions) |
-| Open-ended question rate | 77.5% (questions that cannot be answered yes/no) |
-| Bias flags raised | 0 (no bias detected across 10 screening reports) |
+| Decisions matching the human recruiter | 6 of 10 (60%). Three failed and count as wrong |
+| Baseline: always answer SHORTLIST | 6 of 10 (60%), so the system did no better |
+| Rejections caught | 0 of 2. Both failed during screening |
+| Deal-breakers caught | 0 of 1. It failed during screening |
+| Average score error | 0.71 points, on the 7 that finished |
+| Interview packs with exactly 8 questions | 5 of 5 |
+| Open-ended questions | 77.5% |
+| Bias flags | 0 across 7 audited reports. Three were never audited |
+| Interview evidence found word for word in the CV | Not measured yet |
+
+This table used to report 85.7% accuracy and 100% deal-breaker precision. The first left out the failures. The second had no cases to measure.
+
+**What probably went wrong:** the prompt tells the model to stop at a deal-breaker, and the code crashed on replies with no score or decision. The raw replies were not saved, so this is not confirmed. A deal-breaker is now always a REJECT, and any other incomplete reply is reported as an error. The fix has unit tests, but the full evaluation still needs a rerun.
 
 To run evaluations yourself:
 ```bash
@@ -223,17 +236,17 @@ TalentLens should be used as a triage and drafting tool only. Every shortlisting
 
 ### What works well
 - Section-aware CV chunking correctly separates experience, education, skills, and projects for all 25 CVs
-- The 4-gate chain-of-thought screening prompt reliably detects deal-breakers and populates skill assessments with CV evidence
-- Bias detection runs automatically on every report and catches the five defined bias types
+- The 4-gate screening prompt fills in skill assessments with CV evidence
+- Bias detection runs automatically on every report. Whether it catches real bias is untested
 - Redis caching with per-endpoint TTLs works correctly — cache hit/miss is returned in every response
 - Parallel batch screening processes multiple candidates concurrently using asyncio
 - Multi-turn chat with session memory works — conversations persist for 30 minutes
-- All 12 pytest tests pass
+- The pytest suite passes. It uses mocked model replies, so it does not measure answer quality
 - Docker Compose starts all three services cleanly with a persistent ChromaDB volume — index survives restarts
 
 ### Limitations and known issues
 - Probe similarity scores are lower than the 0.60 threshold in the assessment spec — adjusted to 0.30 to match the actual similarity scale of the all-MiniLM-L6-v2 model. The retrieval results are correct but the scores are calibrated differently from OpenAI embeddings.
-- 3 out of 10 evaluation candidates returned errors during screening due to a null score edge case in some CV formats. This is handled gracefully but those candidates are excluded from accuracy metrics.
+- The evaluation set has only 10 candidates, with 2 rejections and 1 deal-breaker, so every result is a rough signal.
 - The agent uses a custom reasoning loop instead of LangChain's ReAct framework due to version compatibility issues with the installed LangChain version.
 - Role detection from CV text is keyword-based — candidates who do not explicitly name the role they applied for are indexed with role "Unknown", which affects role-filtered retrieval.
 - The `/shortlist` endpoint runs screening at request time which is slow for large candidate pools. In production this should be pre-computed and cached.

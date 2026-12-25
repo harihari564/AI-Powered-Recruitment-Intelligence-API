@@ -1,8 +1,10 @@
 {
-  "packs_evaluated": 5,
+  "note": "Summary recalculated from the saved April 2026 run. The model has not been rerun since the fixes.",
+  "packs_attempted": 5,
+  "packs_completed": 5,
   "question_count_accuracy_pct": 100.0,
   "open_ended_rate_pct": 77.5,
-  "evidence_accuracy_pct": 100.0,
+  "evidence_verbatim_pct": null,
   "results": [
     {
       "candidate_id": "C001",

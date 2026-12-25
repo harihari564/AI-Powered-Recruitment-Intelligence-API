@@ -27,6 +27,26 @@ def clean_json(text):
     return text
 
 
+def resolve_outcome(raw):
+    """Return (decision, score, deal_breaker) from the model's JSON.
+
+    The prompt tells the model to stop at a deal-breaker, so those replies have no
+    decision or score. They are rejections. Any other gap is a failed screening and
+    must not be turned into a made-up HOLD.
+    """
+    deal_breaker = raw.get("deal_breaker_triggered") is True
+    decision = "REJECT" if deal_breaker else raw.get("decision")
+    if decision not in ("SHORTLIST", "HOLD", "REJECT"):
+        raise RuntimeError(f"Model returned no valid decision: {decision!r}")
+    try:
+        score = max(1, min(10, int(raw.get("overall_score"))))
+    except (TypeError, ValueError):
+        if not deal_breaker:
+            raise RuntimeError("Model returned no valid score") from None
+        score = 1
+    return decision, score, deal_breaker
+
+
 def run_bias_check(report):
     msgs = registry.get_messages("bias_detection",
         screening_report_json=report.model_dump_json(indent=2),
@@ -49,8 +69,9 @@ def run_bias_check(report):
         return BiasAuditReport(
             screened_report_id=report.candidate_id,
             flags=[],
-            overall_risk="none",
-            recommendation=f"Bias check error: {e}"
+            overall_risk="unknown",
+            recommendation="Bias check failed. Review this report by hand.",
+            error=str(e)
         )
 
 
@@ -79,34 +100,27 @@ def run_screening(candidate_id, role_title):
         skill=x.get("skill", ""),
         status=x.get("status", "not_found"),
         evidence=x.get("evidence", "")
-    ) for x in raw.get("essential_skills", [])]
+    ) for x in raw.get("essential_skills") or []]
 
     des = [SkillAssessment(
         skill=x.get("skill", ""),
         status=x.get("status", "not_found"),
         evidence=x.get("evidence", "")
-    ) for x in raw.get("desirable_skills", [])]
+    ) for x in raw.get("desirable_skills") or []]
 
-    try:
-        score = max(1, min(10, int(raw.get("overall_score", 5))))
-    except (TypeError, ValueError):
-        score = 1
-
-    decision = raw.get("decision", "HOLD")
-    if decision not in ["SHORTLIST", "HOLD", "REJECT"]:
-        decision = "HOLD"
+    decision, score, deal_breaker = resolve_outcome(raw)
 
     report = ScreeningReport(
         candidate_id=raw.get("candidate_id", candidate_id),
         candidate_name=cname,
         role_applied=raw.get("role_applied", role_title),
-        deal_breaker_triggered=raw.get("deal_breaker_triggered", False),
+        deal_breaker_triggered=deal_breaker,
         deal_breaker_reason=raw.get("deal_breaker_reason"),
         essential_skills=ess,
         desirable_skills=des,
         overall_score=score,
         decision=decision,
-        rationale=raw.get("rationale") or "",
+        rationale=raw.get("rationale") or raw.get("deal_breaker_reason") or "",
         screened_at=datetime.utcnow()
     )
 

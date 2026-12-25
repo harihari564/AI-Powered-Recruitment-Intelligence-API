@@ -122,7 +122,9 @@ def test_comms_no_banned():
     banned = ["we had many strong candidates", "unfortunately", "at this time", "moving forward with other candidates"]
     email = "Dear Priya,\n\nWe loved your FastAPI project. Priya, we will be in touch soon.\n\nBest,\nTeam"
     mock_result = {"email_body": email, "tone_used": "SHORTLIST", "retry_count": 0}
-    with patch("app.routers.comms.run_screening", return_value=mock_screening()), \
+    sections = [{"text": "CV", "meta": {"candidate_name": "Priya Nair", "role_applied": "Junior Software Engineer"}}]
+    with patch("app.routers.comms.get_cv_sections", return_value=sections), \
+         patch("app.routers.comms.run_screening", return_value=mock_screening()), \
          patch("app.routers.comms.run_comms", return_value=mock_result):
         r = client.post("/comms", json={"candidate_id": "C001", "outcome": "SHORTLIST"}, headers=H)
     assert r.status_code == 200

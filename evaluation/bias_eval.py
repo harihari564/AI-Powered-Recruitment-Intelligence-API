@@ -22,6 +22,8 @@ def run():
         try:
             resp = run_screening(cid, role)
             audit = resp.bias_audit
+            if audit.error:
+                raise RuntimeError(f"Bias check failed: {audit.error}")
             print(f"{len(audit.flags)} flags | risk={audit.overall_risk}")
             for f in audit.flags:
                 all_flag_types.append(f.bias_type)
@@ -32,8 +34,11 @@ def run():
 
     from collections import Counter
     type_counts = Counter(all_flag_types)
+    failed = sum("error" in a for a in audits)
     summary = {
-        "candidates_audited": len([a for a in audits if "error" not in a]),
+        "candidates_attempted": len(audits),
+        "failed": failed,
+        "candidates_audited": len(audits) - failed,
         "total_flags": len(all_flag_types),
         "most_common_bias": type_counts.most_common(1)[0][0] if type_counts else "none",
         "bias_type_counts": dict(type_counts),

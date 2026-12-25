@@ -5,7 +5,7 @@ load_dotenv()
 
 from app.llm import chat
 from rag.retriever import search_cvs, get_cv_sections, list_candidates_for_role
-from chains.screening import fmt_cv, clean_json
+from chains.screening import fmt_cv, clean_json, resolve_outcome
 from chains.comparison import run_comparison
 from prompts.registry import registry
 
@@ -30,12 +30,13 @@ def _fast_screen(candidate_id: str, role_title: str) -> dict:
         candidate_name=cname,
         role_title=role_title)
     raw = json.loads(clean_json(chat(msgs)))
+    decision, score, _ = resolve_outcome(raw)
     result = {
         "candidate_id": cid,
         "name": raw.get("candidate_name", cname),
-        "decision": raw.get("decision", "HOLD"),
-        "score": raw.get("overall_score", 5),
-        "rationale": raw.get("rationale", "")
+        "decision": decision,
+        "score": score,
+        "rationale": raw.get("rationale") or raw.get("deal_breaker_reason") or ""
     }
     _screen_cache[key] = json.dumps(result)
     return result
